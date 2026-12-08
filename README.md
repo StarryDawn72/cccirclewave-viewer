@@ -1,0 +1,3 @@
+# Geometry Dash CCCircleWave Viewer
+
+A silly tool to view GD's circle effect. It's present in things like jump pad effects, player respawn, portals, and a lot more.

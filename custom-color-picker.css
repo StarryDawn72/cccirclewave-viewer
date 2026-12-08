@@ -1,0 +1,74 @@
+:root {
+    --color-picker-border-color: var(--accent-light);
+    --color-picker-text-color: var(--secondary);
+    --color-picker-button-fill-color: var(--accent-light);
+    --color-picker-button-hover-color: var(--accent);
+}
+
+.custom-color-picker {
+    --hue: 180;
+    --saturation: 0;
+    --value: 100;
+
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid var(--color-picker-border-color);
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.custom-color-picker-box {
+    width: 100%;
+    height: 200px;
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0), #000),
+        linear-gradient(to right, #fff, rgba(255, 255, 255, 0)),
+        hsl(var(--hue), 100%, 50%);
+
+    border: 1px solid var(--color-picker-border-color);
+    position: relative;
+    touch-action: none
+}
+
+.custom-color-picker-thumb {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    box-sizing: border-box;
+    border: 6px solid white;
+    outline: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 100%;
+    transform: translate(-50%, -50%);
+    background-color: hsl(0, 0%, 100%);
+    pointer-events: none;
+    cursor: pointer;
+}
+
+.custom-color-picker span {
+    display: flex;
+    gap: 5px;
+}
+
+.custom-color-picker button {
+    border: none;
+    outline: none;
+    font-size: 10pt;
+    color: var(--color-picker-text-color);
+    padding: 6px 10px;
+    border-radius: 6px;
+    background-color: var(--color-picker-button-fill-color);
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    &:hover {
+        background-color: var(--color-picker-button-hover-color)
+    }
+}
